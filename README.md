@@ -1,7 +1,5 @@
 # BrewedIQ: Insights into Managing a Coffee Chain
-
 A streamlit dashboard for analyzing coffee shop sales. Features interactive filters, KPI tracking, and visualiations for sales trends, time-of-day performance, top products, and store comparions.
-
 Live Demo: **[View Dashboard](https://brewediq.streamlit.app/)**
 
 ## Table of Contents
